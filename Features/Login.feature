@@ -1,4 +1,4 @@
-Feature: Orange HRM login
+Feature: Orange HRM login - Tester Update
 
   Scenario: Valid Login
     Given open the firefox browser
