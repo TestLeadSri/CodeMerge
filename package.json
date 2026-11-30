@@ -1,0 +1,22 @@
+{
+  "name": "codemerge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
