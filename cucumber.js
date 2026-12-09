@@ -5,7 +5,7 @@ module.exports = {
     require: ["StepDefinition/**/*.ts"],
     format: [
       "progress",
-      "html:cucumber-report.html",
+      "html:cucumber-report/index.html",
       "allure-cucumberjs/reporter"
     ],
     formatOptions: {
